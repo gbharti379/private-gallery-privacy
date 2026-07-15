@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Private Gallery</title>
+<meta name="description" content="Private Gallery privacy policy: the app has no internet permission and collects no data. Your photos never leave your phone.">
+<style>
+  :root {
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --text: #0F172A;
+    --muted: #64748B;
+    --accent: #16A34A;
+    --accent-soft: #DCFCE7;
+    --border: #E2E8F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F172A;
+      --surface: #16203A;
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --accent: #22C55E;
+      --accent-soft: #14532D;
+      --border: #1E293B;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #F8FAFC; --surface: #FFFFFF; --text: #0F172A; --muted: #64748B;
+    --accent: #16A34A; --accent-soft: #DCFCE7; --border: #E2E8F0;
+  }
+  :root[data-theme="dark"] {
+    --bg: #0F172A; --surface: #16203A; --text: #F1F5F9; --muted: #94A3B8;
+    --accent: #22C55E; --accent-soft: #14532D; --border: #1E293B;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 68ch;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 8px;
+  }
+  header svg { flex: none; }
+  .app-name {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  .app-name span { color: var(--muted); font-weight: 400; }
+  h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 20px 0 4px;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0 0 32px;
+  }
+  .tldr {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 0 0 40px;
+  }
+  .tldr p { margin: 0; }
+  .tldr strong { color: var(--accent); }
+  h2 {
+    font-size: 20px;
+    margin: 40px 0 10px;
+    letter-spacing: -0.01em;
+  }
+  p, li { font-size: 16px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  .verify {
+    background: var(--accent-soft);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 24px 0;
+  }
+  .verify p { margin: 0; font-size: 15px; }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  footer p { margin: 0 0 6px; font-size: 13.5px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg width="40" height="40" viewBox="26 20 56 69" role="img" aria-label="Private Gallery logo">
+      <path fill="var(--accent)" fill-rule="evenodd" d="M54,26 L76,34 L76,53 C76,68.5 67,77.5 54,83 C41,77.5 32,68.5 32,53 L32,34 Z
+        M50,45 a5,5 0 1,1 -10,0 a5,5 0 1,1 10,0 Z
+        M40,66 L50,53 L55.5,59 L60.5,54 L68,66 Z"/>
+    </svg>
+    <div class="app-name">Private Gallery <span>· Android</span></div>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Effective July 14, 2026 · Applies to Private Gallery v0.2.0 and later (package <code>com.privategallery</code>)</p>
+
+  <div class="tldr">
+    <p><strong>The short version:</strong> Private Gallery collects no data. None. The app does not request the Android INTERNET permission, so it is technically incapable of sending your photos, your searches, or anything else off your phone.</p>
+  </div>
+
+  <h2>What we collect</h2>
+  <p>Nothing. Private Gallery has no servers, no accounts, no analytics, no advertising, no crash reporting, and no tracking of any kind. We never see your photos, your searches, your location, or even the fact that you use the app.</p>
+
+  <div class="verify">
+    <p><strong>Verify it yourself:</strong> open Android Settings → Apps → Private Gallery → Permissions. You will find no "Internet" or network access, because the app never requests it. Any APK inspector will confirm the same.</p>
+  </div>
+
+  <h2>What happens on your phone</h2>
+  <p>All of the app's intelligence runs locally, on your device:</p>
+  <ul>
+    <li><strong>AI search:</strong> a bundled machine-learning model (CLIP) runs on your phone to make photos searchable by description. The resulting search index — numeric embeddings, category labels, and image hashes — is stored in the app's private storage on your device.</li>
+    <li><strong>Places:</strong> if a photo contains GPS coordinates in its EXIF data, the app matches them against an offline city list bundled inside the app. No map service or network lookup is involved.</li>
+    <li><strong>Cleanup and Memories:</strong> duplicate detection, blur scoring, and "years ago" grouping are computed locally from your photo files.</li>
+  </ul>
+  <p>This index never leaves your device: the app opts out of Android's cloud backup, and uninstalling the app deletes the index entirely. Your photos themselves are never copied, moved, or modified by indexing.</p>
+
+  <h2>Permissions the app requests</h2>
+  <ul>
+    <li><strong>Photos and videos:</strong> required to display your gallery and build the on-device search index. On Android 14+ you can grant access to only selected photos.</li>
+    <li><strong>Biometrics / screen lock:</strong> used only for the optional App Lock feature. Authentication is performed by Android itself — the app never sees or stores your fingerprint, face, or PIN.</li>
+  </ul>
+  <p>The app requests no camera, microphone, location, contacts, or network permissions.</p>
+
+  <h2>Third parties</h2>
+  <p>There are none. The app contains no third-party analytics, advertising, or tracking SDKs. If you install Private Gallery from Google Play, the download and updates are handled by Google Play itself under <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>; that is outside the app and applies to any Play app.</p>
+
+  <h2>Children</h2>
+  <p>Private Gallery collects no data from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy ever changes — for example, if a future version adds an optional online feature — the change will be listed here with a new effective date, and the app's core guarantee will remain verifiable through its requested permissions.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:gbharti379@gmail.com">gbharti379@gmail.com</a></p>
+
+  <footer>
+    <p>Private Gallery — your photos never leave your phone.</p>
+    <p>City names data © <a href="https://www.geonames.org/" rel="noopener">GeoNames</a>, licensed CC-BY 4.0.</p>
+  </footer>
+</main>
+</body>
+</html>
